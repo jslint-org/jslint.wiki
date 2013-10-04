@@ -8,3 +8,4 @@ These are some of the uses that are possible:
   * [JSLint Reporter](https://github.com/FND/jslint-reporter) (using Node.js)
   * [JSLint Utils](https://github.com/dylon/jslint-utils) (using Node.js or Rhino)
   * [jslint4java](https://code.google.com/p/jslint4java/) (based on Rhino, also integrates with Ant and Maven)
+  * [JSLint.NET](https://jslintnet.codeplex.com/) (using V8 for .NET, also integrates with MSBuild and Visual Studio)
