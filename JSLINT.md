@@ -9,4 +9,4 @@ These are some of the uses that are possible:
   * [JSLint Utils](https://github.com/dylon/jslint-utils) (using Node.js or Rhino)
   * [jslint4java](https://code.google.com/p/jslint4java/) (based on Rhino, also integrates with Ant and Maven)
   * [JSLint.NET](https://jslintnet.codeplex.com/) (using V8 for .NET, also integrates with MSBuild and Visual Studio)
-  * [jslint-sbt-plugin](https://github.com/typesafehub/jslint-sbt-plugin/) (provides native browser and in-jvm execution options)
+  * [jslint-sbt-plugin](https://github.com/typesafehub/jslint-sbt-plugin/) (provides an sbt plugin for high performance native-browser-based and in-jvm linting)
