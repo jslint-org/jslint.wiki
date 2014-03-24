@@ -3,7 +3,8 @@ JSLINT is a JavaScript function that implements the JSLint code quality tool. Th
 These are some of the uses that are possible:
 
 * [JSLint in a web page](https://github.com/douglascrockford/JSLint/wiki/JSLINT-in-a-web-page)
-* JSLint integration is available for a variety of editors and IDEs
+* JSLint integration is available for a variety of editors and IDEs:
+  * [Atom](https://atom.io) package by tcarlsen: https://github.com/tcarlsen/atom-jslint
 * JSLint on the command line:
   * via [Grunt](http://gruntjs.com) (e.g. https://npmjs.org/package/grunt-jslint)
   * [node-jslint](https://github.com/reid/node-jslint)
