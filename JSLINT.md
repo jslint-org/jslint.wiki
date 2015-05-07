@@ -11,5 +11,5 @@ These are some of the uses that are possible:
   * [JSLint Reporter](https://github.com/FND/jslint-reporter) (using Node.js)
   * [JSLint Utils](https://github.com/dylon/jslint-utils) (using Node.js or Rhino)
   * [jslint4java](https://code.google.com/p/jslint4java/) (based on Rhino, also integrates with Ant and Maven)
-  * [JSLint.NET](https://jslintnet.codeplex.com/) (using V8 for .NET, also integrates with [MSBuild](https://www.nuget.org/packages/JSLintNet.MSBuild/) and [Visual Studio](http://visualstudiogallery.msdn.microsoft.com/ede12aa8-0f80-4e6f-b15c-7a8b3499370e))
+  * [JSLint.NET](https://github.com/benquarmby/jslintnet) (using V8 for .NET, also integrates with [MSBuild](https://www.nuget.org/packages/JSLintNet.MSBuild/) and [Visual Studio](http://visualstudiogallery.msdn.microsoft.com/ede12aa8-0f80-4e6f-b15c-7a8b3499370e))
   * [jslint-sbt-plugin](https://github.com/typesafehub/jslint-sbt-plugin/) (provides an sbt plugin for high performance native-browser-based and in-jvm linting)
