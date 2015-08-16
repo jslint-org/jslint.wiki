@@ -1,21 +1,32 @@
-This shows how to use JSLINT in a web page.
+This shows how to use JSlint in a web page.
 
-Call the JSLINT function, passing in a source text (either a string or an array of strings) and an optional options object. 
+Call the JSlint function, passing in a source text (either a string or an array of strings), an optional options object, and an optional array of globals variables that the file is allowed readonly access. 
 
-            JSLINT(source, options);
+`jslint(source, options, globals);`
 
-After JSLINT returns, a data object becomes available that can be used for further analysis and reporting.
+jslint returns an object containing its results. The object contains a lot of valuable information. It can be used to generate reports. The object contains:
 
-            data = JSLINT.data();
-
-The error report contains all of the warnings as a fragment of HTML text. It can be inserted using innerHTML.
-
-            errtext = JSLINT.error_report(data);
-
-The function report contains information about each function and its place in the program as a fragment of HTML text. It can be inserted using innerHTML.
-
-            retext = JSLINT.report(data);
-
-The properties report contains all of the property names used in the report in the form on a /*properties*/ directive.
-
-            protext = JSLINT.properties_report(JSLINT.property);
+* edition: the version of JSLint that did the analysis.
+* functions: an array of objects that represent all of the functions declared in the file.
+* global: an object representing the global object. Its .context property is an object containing a property for each global variable.
+* id: "(JSLint)"
+* imports: an array of strings representing each of the imports.
+* json: true if the file is a JSON text.
+* lines: an array of strings, the source.
+* module: true if an import or export statement was used.
+* ok: true if no warnings were generated. This is what you want.
+* option: the option argument.
+* property: a property object.
+* stop: true if JSLint was unable to finish. You don't want this.
+* tokens: an array of objects representing the tokens in the file.
+* tree: the token objects arranged in a tree.
+* warnings: an array of warning objects. A warning object can contain:
+ * name: 'JSLintError'
+ * column: A column number in the file.
+ * line: A line number in the file.
+ * code: A warning code string.
+ * message: The warning message string.
+ * a: Exhibit A.
+ * b: Exhibit B.
+ * c: Exhibit C.
+ * d: Exhibit D.
