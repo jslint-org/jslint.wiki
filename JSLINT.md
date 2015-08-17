@@ -1,4 +1,4 @@
-JSLINT is a JavaScript function that implements the JSLint code quality tool. The JSLINT function is itself independent of the browser or any other platform, so it can be run in any JavaScript environment without modification. All that is required is to provide some plumbing to get source and options to JSLINT, and to do something interesting with its products.
+jslint is a JavaScript function that implements the JSLint code quality tool. The jslint function is itself independent of the browser or any other platform, so it can be run in any JavaScript environment without modification. All that is required is to provide some plumbing to get source and options to jslint, and to do something interesting with its products.
 
 These are some of the uses that are possible:
 
