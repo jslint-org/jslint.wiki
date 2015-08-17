@@ -1,6 +1,6 @@
-This shows how to use JSlint in a web page.
+This shows how to use JSLint in a web page.
 
-Call the JSlint function, passing in a source text (either a string or an array of strings), an optional options object, and an optional array of globals variables that the file is allowed readonly access. 
+Call the JSLint function, passing in a source text (either a string or an array of strings), an optional options object, and an optional array of globals variables that the file is allowed readonly access. 
 
 `jslint(source, options, globals);`
 
